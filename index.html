@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VBX Offshore | Inspeção, reparo e mão de obra offshore</title>
+<meta name="claude:search" content="Site institucional de uma empresa offshore de inspeção, reparo e locação de mão de obra para o setor de petróleo. A rolagem desce de uma plataforma ilustrada até o fundo do mar, com serviços, processo em quatro etapas, segurança e formulário de pedido de proposta. Visual escuro azul-marinho com laranja de segurança, estilo landing page com scrollytelling.">
+<meta name="description" content="A VBX Offshore faz inspeção, reparo e locação de mão de obra para empresas do setor de petróleo e gás, do convés ao leito marinho.">
+<meta name="theme-color" content="#070b14">
+<!-- prévia com dados provisórios: fora do Google até o site definitivo -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="assets/logo-light.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/scrollcraft.css">
+<link rel="stylesheet" href="css/styles.css">
+<noscript><style>[data-sc-cue],[data-sc-in],[data-sc-stagger] > *{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="sc-grain" aria-hidden="true"></div>
+
+<!-- ============================ HEADER ============================ -->
+<header class="bar" id="bar">
+  <a class="bar__mark" href="#inicio" aria-label="VBX Offshore, voltar ao início">
+    <img src="assets/logo-light.png" width="535" height="230" alt="VBX Offshore">
+  </a>
+  <nav class="bar__nav" id="menu" aria-label="Principal">
+    <a href="#servicos">Serviços</a>
+    <a href="#processo">Como trabalhamos</a>
+    <a href="#seguranca">Segurança</a>
+    <a href="#contato">Contato</a>
+  </nav>
+  <a class="btn btn--signal bar__cta" href="#contato">Solicitar proposta</a>
+  <button class="bar__toggle" type="button" aria-expanded="false" aria-controls="menu">
+    <span class="sr">Abrir menu</span><span class="bar__burger" aria-hidden="true"></span>
+  </button>
+</header>
+
+<!-- ======================= DEPTH GAUGE (nav) ======================= -->
+<nav class="gauge" aria-label="Profundidade da página">
+  <div class="gauge__track" aria-hidden="true"><span class="gauge__fill" id="gaugeFill"></span></div>
+  <ol class="gauge__stops">
+    <li><a href="#inicio" data-depth="0"><b>0 m</b> Superfície</a></li>
+    <li><a href="#servicos" data-depth="40"><b>40 m</b> Serviços</a></li>
+    <li><a href="#processo" data-depth="120"><b>120 m</b> Processo</a></li>
+    <li><a href="#seguranca" data-depth="220"><b>220 m</b> Segurança</a></li>
+    <li><a href="#contato" data-depth="300"><b>300 m</b> Leito</a></li>
+  </ol>
+  <output class="gauge__now" id="gaugeNow" aria-hidden="true">0 m</output>
+</nav>
+
+<main id="conteudo">
+
+<!-- ===================== 1 · SUPERFÍCIE (hero) ===================== -->
+<section id="inicio" class="hero" data-sc-act="pin" data-sc-span="2.3" data-sc-drift="#0a1a36">
+  <div data-sc-stage class="hero__stage">
+    <div class="hero__sky" aria-hidden="true"></div>
+
+    <!-- far plane: distant rig on the horizon -->
+    <div class="hero__far" data-sc-parallax="-0.5" aria-hidden="true">
+      <svg viewBox="0 0 200 90" class="far-rig">
+        <g fill="#16264a">
+          <rect x="40" y="52" width="6" height="38"/><rect x="70" y="52" width="6" height="38"/><rect x="100" y="52" width="6" height="38"/>
+          <rect x="30" y="44" width="90" height="10"/><rect x="38" y="30" width="34" height="14"/><rect x="80" y="34" width="30" height="10"/>
+          <polygon points="56,30 62,4 68,30"/>
+        </g>
+        <circle cx="62" cy="6" r="1.6" fill="#ffb15c"/>
+      </svg>
+    </div>
+
+    <div class="hero__sea-back" aria-hidden="true"></div>
+
+    <!-- mid plane: the platform, drawn from the logo's silhouette -->
+    <div class="hero__rig" data-sc-parallax="-1.3" aria-hidden="true">
+      <svg viewBox="0 0 640 560" class="rig">
+        <defs>
+          <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#1b2a47"/><stop offset="1" stop-color="#0a1222"/>
+          </linearGradient>
+        </defs>
+        <!-- flare boom + flame -->
+        <line x1="150" y1="282" x2="44" y2="178" stroke="#0d1729" stroke-width="7"/>
+        <line x1="150" y1="282" x2="44" y2="178" stroke="#1d2d4d" stroke-width="2" stroke-dasharray="4 8"/>
+        <path class="flame" d="M44 178c-8-10-4-22 2-30 1 9 7 12 6 20 4-4 5-9 4-14 8 9 6 22-2 26z" fill="#ff8a2a"/>
+        <!-- legs -->
+        <g fill="url(#steel)">
+          <rect x="170" y="318" width="26" height="242"/><rect x="282" y="318" width="26" height="242"/>
+          <rect x="394" y="318" width="26" height="242"/><rect x="486" y="318" width="26" height="242"/>
+        </g>
+        <g stroke="#13203a" stroke-width="5" fill="none">
+          <path d="M196 380 282 450M282 380 196 450M308 380 394 450M394 380 308 450M420 380 486 450M486 380 420 450"/>
+          <path d="M183 470H499"/>
+        </g>
+        <!-- decks -->
+        <rect x="140" y="292" width="390" height="30" fill="#0e182c"/>
+        <rect x="140" y="292" width="390" height="3" fill="#2a3d63"/>
+        <rect x="160" y="226" width="120" height="66" fill="#111c33"/>
+        <rect x="290" y="244" width="96" height="48" fill="#0f1a30"/>
+        <rect x="396" y="214" width="112" height="78" fill="#121e36"/>
+        <!-- lit windows -->
+        <g fill="#ffb867">
+          <rect x="172" y="240" width="10" height="5"/><rect x="190" y="240" width="10" height="5" opacity=".5"/><rect x="226" y="240" width="10" height="5"/>
+          <rect x="172" y="260" width="10" height="5" opacity=".6"/><rect x="244" y="260" width="10" height="5"/>
+          <rect x="304" y="258" width="8" height="4"/><rect x="340" y="258" width="8" height="4" opacity=".5"/>
+          <rect x="410" y="230" width="10" height="5"/><rect x="430" y="230" width="10" height="5" opacity=".6"/><rect x="470" y="250" width="10" height="5"/>
+          <rect x="410" y="270" width="10" height="5" opacity=".5"/><rect x="490" y="270" width="10" height="5"/>
+          <rect x="150" y="304" width="380" height="2" opacity=".35"/>
+        </g>
+        <!-- derrick (lattice) -->
+        <g stroke="#14223d" stroke-width="4" fill="none" stroke-linejoin="round">
+          <path d="M196 226 228 40 260 226"/>
+          <path d="M202 190H254M208 150H248M214 110H242M220 72H236"/>
+          <path d="M202 190 248 150M254 190 208 150M208 150 242 110M248 150 214 110M214 110 236 72M242 110 220 72"/>
+        </g>
+        <rect x="220" y="28" width="16" height="14" fill="#14223d"/>
+        <circle cx="228" cy="26" r="2.4" fill="#ff5a3a"/>
+        <!-- crane -->
+        <rect x="372" y="178" width="16" height="36" fill="#14223d"/>
+        <path d="M380 184 262 110" stroke="#16264a" stroke-width="7"/>
+        <path d="M380 184 262 110" stroke="#ff7a1a" stroke-width="1.5" stroke-dasharray="6 10" opacity=".7"/>
+        <path d="M268 114V176" stroke="#2a3d63" stroke-width="1.5"/>
+        <rect x="263" y="176" width="10" height="8" fill="#16264a"/>
+        <!-- helideck -->
+        <path d="M508 252 560 226M508 290 590 226" stroke="#14223d" stroke-width="5"/>
+        <rect x="500" y="218" width="118" height="9" fill="#16264a"/>
+        <rect x="500" y="218" width="118" height="2" fill="#3a5585"/>
+        <g fill="#ffd27a"><circle cx="504" cy="216" r="1.6"/><circle cx="530" cy="216" r="1.6"/><circle cx="560" cy="216" r="1.6"/><circle cx="590" cy="216" r="1.6"/><circle cx="614" cy="216" r="1.6"/></g>
+        <!-- helicopter, flies in on scroll and lands on the helideck -->
+        <g class="heli">
+          <g transform="translate(540 186)">
+            <rect x="-34" y="-4" width="70" height="3" rx="1.5" fill="#0c1426" class="heli__rotor"/>
+            <rect x="-2" y="-1" width="4" height="6" fill="#0c1426"/>
+            <path d="M-20 6c0-6 8-10 20-10s20 6 20 14v6h-40z" fill="#0c1426"/>
+            <path d="M-20 12h-34l-4-8h6l6 6h26z" fill="#0c1426"/>
+            <rect x="-60" y="0" width="3" height="10" fill="#0c1426"/>
+            <path d="M6 2h10l4 8H6z" fill="#304a78"/>
+            <path d="M-14 22h32M-10 16v6M12 16v6" stroke="#0c1426" stroke-width="2.5"/>
+            <circle cx="-58" cy="2" r="1.6" fill="#ff5a3a"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+
+    <!-- front plane: waves that overtake the legs -->
+    <div class="hero__sea-front" data-sc-parallax="1.1" aria-hidden="true">
+      <svg viewBox="0 0 1440 220" preserveAspectRatio="none">
+        <path d="M0 60c120-26 240-26 360 0s240 26 360 0 240-26 360 0 240 26 360 0v160H0z" fill="#0f2246"/>
+        <path d="M0 96c160-22 280-18 420 4s260 20 400-2 300-26 460-4 160 18 160 18v128H0z" fill="#0b1a38"/>
+        <path d="M0 140c200-16 360-10 520 6s320 14 480 0 300-18 440-6v80H0z" fill="#091631"/>
+      </svg>
+    </div>
+
+    <div class="hero__copy" data-sc-cue="0 0.42 0">
+      <h1 class="display display--hero">Inspeção, reparo e mão de obra para quem opera no mar.</h1>
+      <p class="lede">A VBX Offshore mantém plataformas e unidades de produção funcionando com segurança, do convés ao leito marinho.</p>
+      <div class="actions">
+        <a class="btn btn--signal" href="#contato">Solicitar proposta</a>
+        <a class="btn btn--ghost" href="#servicos">Ver serviços</a>
+      </div>
+    </div>
+
+    <!-- the water rises over everything: the descent begins -->
+    <div class="hero__water" aria-hidden="true">
+      <svg class="hero__water-edge" viewBox="0 0 1440 60" preserveAspectRatio="none">
+        <path d="M0 30c120-20 240-20 360 0s240 20 360 0 240-20 360 0 240 20 360 0v30H0z" fill="#0a1a36"/>
+        <path d="M0 30c120-20 240-20 360 0s240 20 360 0 240-20 360 0 240 20 360 0" fill="none" stroke="#4f7fd0" stroke-opacity=".5" stroke-width="2"/>
+      </svg>
+      <div class="hero__bubbles"></div>
+    </div>
+    <p class="hero__under display display--md" data-sc-cue="0.78">Boa parte do que importa numa plataforma fica abaixo da linha d'água. É ali que a gente também trabalha.</p>
+  </div>
+</section>
+
+<!-- ===================== 2 · LINHA D'ÁGUA (números) ===================== -->
+<section class="nums" aria-labelledby="nums-t" data-sc-act="flow" data-sc-drift="#0a1a36">
+  <div class="wrap">
+    <h2 id="nums-t" class="sr">A VBX em números</h2>
+    <!-- TROCAR: todos os números abaixo são provisórios. Sem número real, a seção deve sair. -->
+    <dl class="nums__grid" data-sc-in data-sc-stagger="90">
+      <div><dt>anos de operação offshore</dt><dd><span class="ph" title="Número provisório">00</span></dd></div>
+      <div><dt>profissionais mobilizados</dt><dd><span class="ph" title="Número provisório">000</span></dd></div>
+      <div><dt>clientes atendidos</dt><dd><span class="ph" title="Número provisório">00</span></dd></div>
+      <div><dt>dias sem acidente com afastamento</dt><dd><span class="ph" title="Número provisório">000</span></dd></div>
+    </dl>
+    <p class="nums__note">Números em atualização.</p>
+  </div>
+</section>
+
+<!-- ===================== 3 · COLUNA D'ÁGUA (serviços) ===================== -->
+<section id="servicos" class="svc" data-sc-act="pan" data-sc-span="4.2" data-sc-drift="#081429">
+  <div data-sc-stage class="svc__stage">
+    <div class="rail" data-sc-pan="0.04">
+      <div class="rail__lead">
+        <h2 class="display display--lg">Três frentes, uma só equipe.</h2>
+        <p class="body">Contrate um serviço isolado ou combine os três num único contrato. A mesma coordenação cuida do escopo, da equipe e do relatório final.</p>
+      </div>
+
+      <article class="card">
+        <figure class="card__media">
+          <img src="assets/img/inspecao.jpg" width="1080" height="1350" loading="lazy" alt="Técnico de luvas mede a espessura de uma tubulação com aparelho de ultrassom, mar ao fundo.">
+          <figcaption>Imagem ilustrativa</figcaption>
+        </figure>
+        <h3 class="card__t">Inspeção</h3>
+        <p>Ensaios não destrutivos e inspeção de equipamentos, tubulações e estruturas, com laudo técnico assinado.</p>
+        <ul class="ticks">
+          <li>Ultrassom e medição de espessura</li>
+          <li>Líquido penetrante e partículas magnéticas</li>
+          <li>Inspeção visual e dimensional</li>
+          <li>Vasos de pressão e caldeiras (NR-13)</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <figure class="card__media">
+          <img src="assets/img/reparo.jpg" width="1080" height="1350" loading="lazy" alt="Soldador de costas, com máscara, reparando uma estrutura metálica no convés ao entardecer.">
+          <figcaption>Imagem ilustrativa</figcaption>
+        </figure>
+        <h3 class="card__t">Reparo</h3>
+        <p>Caldeiraria, soldagem e pintura industrial executadas a bordo, planejadas para parar a operação o mínimo possível.</p>
+        <ul class="ticks">
+          <li>Soldagem com procedimento qualificado</li>
+          <li>Caldeiraria e montagem</li>
+          <li>Pintura e proteção anticorrosiva</li>
+          <li>Substituição de trechos de tubulação</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <figure class="card__media">
+          <img src="assets/img/equipe.jpg" width="1080" height="1350" loading="lazy" alt="Quatro profissionais de macacão laranja e capacete caminham de costas por uma passarela da plataforma.">
+          <figcaption>Imagem ilustrativa</figcaption>
+        </figure>
+        <h3 class="card__t">Mão de obra</h3>
+        <p>Profissionais certificados, mobilizados no prazo e com a documentação de embarque em dia.</p>
+        <ul class="ticks">
+          <li>Soldadores, caldeireiros e pintores</li>
+          <li>Inspetores certificados</li>
+          <li>Técnicos de segurança</li>
+          <li>Supervisão de campo</li>
+        </ul>
+      </article>
+
+      <div class="rail__note">
+        <p class="display display--sm">Seu escopo não está aqui?</p>
+        <p class="body">Descreva o que precisa ser feito e a gente monta a equipe certa.</p>
+        <a class="btn btn--ghost" href="#contato">Falar com a VBX</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 4 · DESCIDA (processo) · o pico ===================== -->
+<section id="processo" class="proc" data-sc-act="pin" data-sc-span="4.6" data-sc-drift="#061022">
+  <div data-sc-stage class="proc__stage">
+    <header class="proc__head" data-sc-cue="0 1 0">
+      <h2 class="display display--lg">Do pedido ao laudo, em quatro etapas.</h2>
+    </header>
+
+    <!-- the riser: drawn by the scroll from the deck to the seabed -->
+    <div class="riser" aria-hidden="true">
+      <svg class="riser__deck" viewBox="0 0 160 40"><rect x="0" y="22" width="160" height="10" fill="#14223d"/><rect x="0" y="22" width="160" height="2" fill="#3a5585"/><rect x="66" y="32" width="28" height="8" fill="#14223d"/></svg>
+      <svg class="riser__pipe" viewBox="0 0 10 1000" preserveAspectRatio="none">
+        <line class="riser__base" x1="5" y1="0" x2="5" y2="1000" vector-effect="non-scaling-stroke"/>
+        <line class="riser__draw" x1="5" y1="0" x2="5" y2="1000" pathLength="1" vector-effect="non-scaling-stroke"/>
+      </svg>
+      <svg class="riser__well" viewBox="0 0 120 60"><rect x="48" y="0" width="24" height="20" fill="#1b2c4f"/><rect x="36" y="20" width="48" height="16" fill="#14223d"/><rect x="40" y="10" width="10" height="6" fill="#ff7a1a"/><path d="M0 60c20-14 40-20 60-20s40 6 60 20z" fill="#0d1830"/></svg>
+    </div>
+
+    <ol class="steps">
+      <li class="step" style="--at:.2" data-sc-cue="0.18">
+        <span class="step__n">1</span>
+        <h3>Diagnóstico</h3>
+        <p>Analisamos o escopo, as normas aplicáveis e os riscos antes de fechar o orçamento.</p>
+      </li>
+      <li class="step" style="--at:.42" data-sc-cue="0.37">
+        <span class="step__n">2</span>
+        <h3>Mobilização</h3>
+        <p>Equipe selecionada, exames e treinamentos conferidos, logística de embarque resolvida.</p>
+      </li>
+      <li class="step" style="--at:.64" data-sc-cue="0.55">
+        <span class="step__n">3</span>
+        <h3>Execução</h3>
+        <p>Trabalho com permissão emitida, supervisão no local e registro diário de cada frente.</p>
+      </li>
+      <li class="step" style="--at:.86" data-sc-cue="0.74">
+        <span class="step__n">4</span>
+        <h3>Relatório</h3>
+        <p>Laudos, fotos e recomendações entregues no formato que a sua fiscalização pede.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===================== 5 · ÁGUAS CALMAS (segurança + clientes) ===================== -->
+<section id="seguranca" class="safe" data-sc-act="flow" data-sc-drift="#050c1b">
+  <div class="wrap safe__grid">
+    <figure class="safe__media" data-sc-reveal="up" data-sc-reveal-at="0.05 0.45">
+      <img src="assets/img/plataforma.jpg" width="1080" height="1350" loading="lazy" alt="Plataforma de petróleo iluminada no mar ao entardecer.">
+      <figcaption>Imagem ilustrativa</figcaption>
+    </figure>
+    <div class="safe__text">
+      <h2 class="display display--lg" data-sc-in>Segurança decide o ritmo do trabalho.</h2>
+      <p class="lede" data-sc-in>Prazo importa. Voltar para casa importa mais. Por isso três regras valem para qualquer contrato da VBX.</p>
+      <ul class="rules" data-sc-in data-sc-stagger="110">
+        <li><h3>Qualquer um pode parar</h3><p>Todo profissional tem autoridade para interromper uma tarefa insegura, sem pedir licença a ninguém.</p></li>
+        <li><h3>Certificação conferida</h3><p>Os treinamentos exigidos para o trabalho offshore são checados antes de cada embarque, não depois.</p></li>
+        <li><h3>Tudo fica registrado</h3><p>Permissões, checklists e ocorrências documentados e disponíveis para a sua auditoria.</p></li>
+      </ul>
+      <!-- TROCAR: selos de certificação reais (ISO 9001, ISO 45001, etc.) -->
+      <div class="seals" aria-label="Certificações">
+        <span class="seal ph">Certificação a confirmar</span>
+        <span class="seal ph">Certificação a confirmar</span>
+        <span class="seal ph">Certificação a confirmar</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap clients">
+    <h2 class="clients__t">Empresas que já contrataram a VBX</h2>
+    <!-- TROCAR: logos de clientes reais, com autorização de uso -->
+    <ul class="clients__row">
+      <li class="ph">Logo do cliente</li><li class="ph">Logo do cliente</li><li class="ph">Logo do cliente</li><li class="ph">Logo do cliente</li><li class="ph">Logo do cliente</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== 6 · LEITO MARINHO (contato) ===================== -->
+<section id="contato" class="seabed" data-sc-act="flow" data-sc-drift="#03070f">
+  <div class="wrap seabed__grid">
+    <div class="seabed__intro">
+      <h2 class="display display--lg" data-sc-in>Conte o que precisa ser feito.</h2>
+      <p class="lede" data-sc-in>Respondemos com escopo, prazo e proposta em até <span class="ph" title="Prazo provisório">1 dia útil</span>.</p>
+      <!-- TROCAR: contatos reais -->
+      <dl class="contact">
+        <div><dt>Telefone</dt><dd><a class="ph" href="tel:+550000000000">(00) 0000-0000</a></dd></div>
+        <div><dt>WhatsApp</dt><dd><a class="ph" href="#contato">(00) 00000-0000</a></dd></div>
+        <div><dt>E-mail</dt><dd><a class="ph" href="mailto:contato@vbxoffshore.com.br">contato@vbxoffshore.com.br</a></dd></div>
+        <div><dt>Base</dt><dd><span class="ph">Endereço, Cidade, UF</span></dd></div>
+      </dl>
+    </div>
+
+    <form class="form" id="form" novalidate>
+      <div class="form__row">
+        <label>Nome<input id="f-nome" name="nome" autocomplete="name" required></label>
+        <label>Empresa<input id="f-empresa" name="empresa" autocomplete="organization" required></label>
+      </div>
+      <div class="form__row">
+        <label>E-mail<input id="f-email" name="email" type="email" autocomplete="email" required></label>
+        <label>Telefone<input id="f-telefone" name="telefone" type="tel" autocomplete="tel"></label>
+      </div>
+      <label>Serviço
+        <select id="f-servico" name="servico" required>
+          <option value="">Escolha uma opção</option>
+          <option>Inspeção</option>
+          <option>Reparo</option>
+          <option>Mão de obra</option>
+          <option>Mais de um serviço</option>
+        </select>
+      </label>
+      <label>O que precisa ser feito<textarea id="f-mensagem" name="mensagem" rows="4" required placeholder="Unidade, local, prazo desejado e um resumo do escopo."></textarea></label>
+      <p class="form__err" id="formErr" role="alert" hidden></p>
+      <button class="btn btn--signal btn--lg" type="submit">Solicitar proposta</button>
+      <p class="form__hint">O botão abre seu aplicativo de e-mail com a mensagem pronta. Se ele não abrir, envie para <span class="ph">contato@vbxoffshore.com.br</span>.</p>
+      <p class="form__done" id="formDone" role="status" hidden></p>
+    </form>
+  </div>
+
+  <aside class="wrap jobs">
+    <p><strong>É profissional offshore?</strong> Envie seu currículo para <a class="ph" href="mailto:rh@vbxoffshore.com.br?subject=Curr%C3%ADculo">rh@vbxoffshore.com.br</a> e entre no nosso banco de talentos.</p>
+  </aside>
+
+  <div class="seabed__floor" aria-hidden="true">
+    <svg viewBox="0 0 1440 200" preserveAspectRatio="none">
+      <path d="M0 120c160-40 300-50 480-20s300 40 460 10 320-50 500-20v110H0z" fill="#0a1426"/>
+      <path d="M0 160c200-30 380-30 560-6s360 26 520 4 260-20 360-10v52H0z" fill="#070f1e"/>
+    </svg>
+  </div>
+
+  <footer class="foot wrap">
+    <img src="assets/logo-light.png" width="535" height="230" alt="VBX Offshore" class="foot__logo">
+    <p>Inspeção, reparo e mão de obra offshore.</p>
+    <p class="foot__small">© <span id="ano">2026</span> VBX Offshore. <span class="ph">CNPJ 00.000.000/0000-00</span></p>
+  </footer>
+</section>
+
+</main>
+
+<script src="js/scrollcraft.js"></script>
+<script src="js/main.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

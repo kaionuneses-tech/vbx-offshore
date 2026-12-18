@@ -1,0 +1,6 @@
+# interno: não vai para o site público
+.claude/
+docs/
+scrollcraft/
+.scrollcraft.json
+CONTEUDO-PENDENTE.md
