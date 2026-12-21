@@ -64,7 +64,7 @@
   transition: background-color var(--sc-d-slow) var(--sc-ease-out), box-shadow var(--sc-d-slow) var(--sc-ease-out);
 }
 .bar.is-solid { background: color-mix(in oklab, var(--sc-canvas) 86%, transparent); backdrop-filter: blur(10px); box-shadow: 0 1px 0 var(--sc-hairline); }
-.bar__mark img { height: 2.9rem; width: auto; }
+.bar__mark img { height: 3.6rem; width: auto; display: block; }
 .bar__nav { display: flex; gap: 1.75rem; margin-left: auto; }
 .bar__nav a { text-decoration: none; font-size: .95rem; font-weight: 500; color: var(--sc-ink-soft); padding-block: .5rem; }
 .bar__nav a:hover, .bar__nav a[aria-current] { color: var(--sc-ink); }
@@ -304,7 +304,7 @@
 .seabed__floor svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 .foot { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 2rem; padding-block: 0 2.5rem; color: var(--sc-ink-soft); font-size: .9rem; }
 .foot p { margin: 0; }
-.foot__logo { height: 3.2rem; width: auto; }
+.foot__logo { height: 3.8rem; width: auto; }
 .foot__small { margin-left: auto !important; }
 
 /* ================================================== reduced motion == */
@@ -325,7 +325,7 @@
 @media (max-width: 860px) {
   :root { --bar-h: 4rem; }
   .bar { gap: 1rem; }
-  .bar__mark img { height: 2.4rem; }
+  .bar__mark img { height: 2.6rem; }
   .bar__cta { display: none; }
   .bar__toggle {
     display: grid; place-items: center; margin-left: auto;

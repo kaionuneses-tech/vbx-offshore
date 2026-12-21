@@ -9,7 +9,9 @@
 <meta name="theme-color" content="#070b14">
 <!-- prévia com dados provisórios: fora do Google até o site definitivo -->
 <meta name="robots" content="noindex, nofollow">
-<link rel="icon" href="assets/logo-light.png">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -25,7 +27,11 @@
 <!-- ============================ HEADER ============================ -->
 <header class="bar" id="bar">
   <a class="bar__mark" href="#inicio" aria-label="VBX Offshore, voltar ao início">
-    <img src="assets/logo-light.png" width="535" height="230" alt="VBX Offshore">
+    <picture>
+      <!-- abaixo de 140 px de largura o guia da marca pede a versão compacta -->
+      <source media="(max-width: 860px)" srcset="assets/logo/vbx-horizontal-compact-reversed.svg">
+      <img src="assets/logo/vbx-horizontal-reversed.svg" width="625" height="256" alt="VBX Offshore">
+    </picture>
   </a>
   <nav class="bar__nav" id="menu" aria-label="Principal">
     <a href="#servicos">Serviços</a>
@@ -380,7 +386,7 @@
   </div>
 
   <footer class="foot wrap">
-    <img src="assets/logo-light.png" width="535" height="230" alt="VBX Offshore" class="foot__logo">
+    <img src="assets/logo/vbx-horizontal-reversed.svg" width="625" height="256" alt="VBX Offshore" class="foot__logo">
     <p>Inspeção, reparo e mão de obra offshore.</p>
     <p class="foot__small">© <span id="ano">2026</span> VBX Offshore. <span class="ph">CNPJ 00.000.000/0000-00</span></p>
   </footer>
